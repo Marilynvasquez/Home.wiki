@@ -5,7 +5,7 @@ Estas propiedades se ponen de manifiesto ante estímulos como la electricidad, l
 Describen características como elasticidad, conductividad eléctrica o térmica, magnetismo o comportamiento óptico, vale saber que, por lo general, no se alteran por otras fuerzas que actúan sobre el material.
 
 Propiedades mecánicas
-editar
+
 -Las propiedades mecánicas son aquellas propiedades de los sólidos que se manifiestan cuando aplicamos una fuerza. Las propiedades mecánicas de los materiales se refieren a la capacidad de los mismos de resistir acciones de cargas: las cargas o fuerzas actúan momentáneamente, tienen carácter de choque.
 
 Cíclicas o de signo variable: las cargas varían por valor, por sentido o por ambos simultáneamente.
@@ -29,3 +29,4 @@ Fibras Textiles. Vegetal (algodón, lino, esparto, papel) ...
 Madera. Dura Haya, Roble, Cerezo, Caoba. ...
 Materiales plásticos. ...
 Materiales compuestos.
+
