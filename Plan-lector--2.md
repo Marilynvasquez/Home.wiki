@@ -1,0 +1,8 @@
+Libro: el ruiseñor y la rosa 
+Autor: Oscar wilde
+-lectura 1
+
+Noche tras noche he cantado sobre el sin conocerlo: noche tras noche he contado su historia a las estrellas, y ahora lo veo, su cabello es oscuro como la flor del Jacinto, y sus labios son rojos como la rosa del deseo 
+
+Lectura 2: Ah! De que cosas tan pequeñas depende la felicidad! he leído todo cuánto han escrito los sabios, y poseo todos los secretos sobre la filosofía, y sin embargo, me siento desdichado por falta de una rosa
+
