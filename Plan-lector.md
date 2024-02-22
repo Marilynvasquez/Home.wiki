@@ -6,3 +6,8 @@ Noche tras noche he cantado sobre el sin conocerlo: noche tras noche he contado 
 
 Lectura 2: Ah! De que cosas tan pequeñas depende la felicidad! he leído todo cuánto han escrito los sabios, y poseo todos los secretos sobre la filosofía, y sin embargo, me siento desdichado por falta de una rosa
 
+Lectura 3:y la rosa maravillosa se volvió rojo, como la rosa del cielo oriental, rojo era el cerco de pétalos, y rojo como un rubí en el corazón
+
+Lectura 4: - dijiste que bailarias si te traía una rosa roja -dijo el estudiante- he aquí la rosa más roja del mundo. Está noche te la prenderas cerca del corazón, y cuando bailemos juntos ella te dirá cuánto te amo.
+ 
+
