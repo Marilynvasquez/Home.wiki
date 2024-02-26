@@ -13,7 +13,8 @@ y la rosa maravillosa se volvió rojo, como la rosa del cielo oriental, rojo era
 
  - dijiste que bailarias si te traía una rosa roja -dijo el estudiante- he aquí la rosa más roja del mundo. Está noche te la prenderas cerca del corazón, y cuando bailemos juntos ella te dirá cuánto te amo.
 
-- 
+- el principe da un baile mañana por la noche
+-murmuró el joven estudiante-, y mi amada asistirá a él. Si le llevo una rosa roja, bailará conmigo hasta el el alba
 
  
 
